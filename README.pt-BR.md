@@ -39,7 +39,7 @@ O próprio console serve de interface. As chamadas à AWS são reais. Os preços
 
 ## Conhecendo a estrutura do projeto
 
-Comece pelo [lab.py](code/lab.py) para entender o que os comandos do console criam e removem. Em [supervisor.py](code/supervisor.py), procure a chamada `bed.converse` e as condições que escolhem as ferramentas. No [tool.py](code/tool.py), confira como o código calcula o gasto sem depender da matemática do modelo. Compare os [eventos](inputs) 2 e 3. Só a continuação envia explicitamente os detalhes da viagem anterior.
+Comece pelo [lab.py](code/lab.py) para entender o que os comandos do console criam e removem. Em [supervisor.py](code/supervisor.py), procure a chamada `bed.converse` e as condições que escolhem as ferramentas. No [tool.py](code/tool.py), confira como o código calcula o gasto sem depender da matemática do modelo. Compare os [eventos](https://github.com/higorbarbosa/hands-on-bedrock-multi-agent-travelpilot/tree/main/inputs) 2 e 3. Só a continuação envia explicitamente os detalhes da viagem anterior.
 
 ```text
 📂 travelpilot211/
@@ -82,8 +82,7 @@ No Amazon Bedrock você pode encontrar **Agents (classic)**. O aviso abaixo expl
 Execute a partir da pasta inicial. Se a pasta já existir, confira o conteúdo antes de continuar. Não reutilize o arquivo de estado de outra execução.
 
 ```bash
-mkdir travelpilot211 && cd travelpilot211 && unzip -q 
-/travelpilot211.zip && ls && ls code && ls inputs
+mkdir travelpilot211 && cd travelpilot211 && unzip -q ~/travelpilot211.zip && ls && ls code && ls inputs
 ```
 
 ![Três scripts e oito eventos de exemplo](images/infra-create-03.png)

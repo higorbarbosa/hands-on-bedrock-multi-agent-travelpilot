@@ -39,7 +39,7 @@ The console is your interface. The AWS calls are real. Prices are fixed examples
 
 ## Explore the project
 
-Start with [lab.py](code/lab.py) to see how the console commands create and clean up resources. In [supervisor.py](code/supervisor.py), follow the call to `bed.converse` and the conditions that select the tools. Open [tool.py](code/tool.py) to check the arithmetic independently of the model. Compare the [events](inputs) for tests 2 and 3 before running them. Only the follow-up carries the previous trip explicitly.
+Start with [lab.py](code/lab.py) to see how the console commands create and clean up resources. In [supervisor.py](code/supervisor.py), follow the call to `bed.converse` and the conditions that select the tools. Open [tool.py](code/tool.py) to check the arithmetic independently of the model. Compare the [events](https://github.com/higorbarbosa/hands-on-bedrock-multi-agent-travelpilot/tree/main/inputs) for tests 2 and 3 before running them. Only the follow-up carries the previous trip explicitly.
 
 ```text
 📂 travelpilot211/
@@ -82,8 +82,7 @@ In Amazon Bedrock you may see **Agents (classic)**. The notice below explains wh
 Run this from the home directory. If the folder already exists, inspect it first. Never reuse another run’s state file.
 
 ```bash
-mkdir travelpilot211 && cd travelpilot211 && unzip -q 
-/travelpilot211.zip && ls && ls code && ls inputs
+mkdir travelpilot211 && cd travelpilot211 && unzip -q ~/travelpilot211.zip && ls && ls code && ls inputs
 ```
 
 ![Three scripts and eight example events](images/infra-create-03.png)
