@@ -1,0 +1,26 @@
+{
+  "actionGroup": "BudgetTools",
+  "function": "calculate",
+  "parameters": [
+    {
+      "name": "people",
+      "value": "2"
+    },
+    {
+      "name": "nights",
+      "value": "4"
+    },
+    {
+      "name": "fare",
+      "value": "850"
+    },
+    {
+      "name": "rate",
+      "value": "380"
+    },
+    {
+      "name": "limit",
+      "value": "5000"
+    }
+  ]
+}

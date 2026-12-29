@@ -1,0 +1,8 @@
+{
+  "question": "Keep all other details. What if we stay only 2 nights? Check the revised budget.",
+  "session": {
+    "people": 2,
+    "nights": 4,
+    "limit": 5000
+  }
+}
